@@ -334,5 +334,12 @@
     "slug": "power-bi-suffit-il-microsoft-fabric",
     "title": "Power BI suffit-il ? Ce que j'ai réellement compris de Microsoft Fabric",
     "url": "https://blog.antoinewang-tech.com/p/power-bi-suffit-il-microsoft-fabric"
+  },
+  "2026-12-01_fabric-multi-region-shortcuts-modele-partage.md": {
+    "author": "Antoine Wang",
+    "date": "2026-12-01",
+    "slug": "fabric-multi-region-shortcuts-modele-partage",
+    "title": "Fabric multi-région : Shortcuts ou modèle sémantique partagé ?",
+    "url": "https://blog.antoinewang-tech.com/p/fabric-multi-region-shortcuts-modele-partage"
   }
 }

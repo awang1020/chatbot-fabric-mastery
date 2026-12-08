@@ -341,5 +341,12 @@
     "slug": "fabric-multi-region-shortcuts-modele-partage",
     "title": "Fabric multi-région : Shortcuts ou modèle sémantique partagé ?",
     "url": "https://blog.antoinewang-tech.com/p/fabric-multi-region-shortcuts-modele-partage"
+  },
+  "2026-12-08_power-bi-rapport-fabric-apps.md": {
+    "author": "Antoine Wang",
+    "date": "2026-12-08",
+    "slug": "power-bi-rapport-fabric-apps",
+    "title": "Power BI : du rapport à l'app, sur le même modèle sémantique",
+    "url": "https://blog.antoinewang-tech.com/p/power-bi-rapport-fabric-apps"
   }
 }

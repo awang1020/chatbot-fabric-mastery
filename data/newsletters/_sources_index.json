@@ -348,5 +348,12 @@
     "slug": "power-bi-rapport-fabric-apps",
     "title": "Power BI : du rapport à l'app, sur le même modèle sémantique",
     "url": "https://blog.antoinewang-tech.com/p/power-bi-rapport-fabric-apps"
+  },
+  "2026-12-15_instructions-agent-prep-data-ai-bi.md": {
+    "author": "Antoine Wang",
+    "date": "2026-12-15",
+    "slug": "instructions-agent-prep-data-ai-bi",
+    "title": "Où mettre son instruction pour l'agent - Data Agent vs Prep data for AI",
+    "url": "https://blog.antoinewang-tech.com/p/instructions-agent-prep-data-ai-bi"
   }
 }

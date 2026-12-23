@@ -355,5 +355,12 @@
     "slug": "instructions-agent-prep-data-ai-bi",
     "title": "Où mettre son instruction pour l'agent - Data Agent vs Prep data for AI",
     "url": "https://blog.antoinewang-tech.com/p/instructions-agent-prep-data-ai-bi"
+  },
+  "2026-12-22_microsoft-fabric-apps-rayfin-vscode.md": {
+    "author": "Antoine Wang",
+    "date": "2026-12-22",
+    "slug": "microsoft-fabric-apps-rayfin-vscode",
+    "title": "Créer votre première app Rayfin dans VS Code avec GitHub Copilot",
+    "url": "https://blog.antoinewang-tech.com/p/microsoft-fabric-apps-rayfin-vscode"
   }
 }
